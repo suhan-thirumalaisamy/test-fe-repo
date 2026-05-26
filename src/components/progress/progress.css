@@ -1,0 +1,109 @@
+.application-progress {
+  padding: 24px;
+  max-width: 390px;
+  margin: 0 auto;
+}
+
+.application-progress__title {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 24px;
+  margin: 0 0 24px 0;
+  color: #1a1a1a;
+}
+
+.application-progress__container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.progress-line {
+  position: absolute;
+  left: 19px;
+  top: 40px;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(to bottom, #3b82f6 0%, #e5e7eb 50%);
+}
+
+.progress-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.progress-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.progress-step__circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  border: 2px solid #e5e7eb;
+  flex-shrink: 0;
+  transition: all 0.3s ease;
+}
+
+.progress-step__number {
+  font-family: 'Arial', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+}
+
+.progress-step__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.progress-step__label {
+  font-family: 'Arial', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b7280;
+  padding-top: 8px;
+  line-height: 14.4px;
+}
+
+.progress-step--active .progress-step__circle {
+  background: #3b82f6;
+  border-color: #3b82f6;
+}
+
+.progress-step--active .progress-step__number {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.progress-step--active .progress-step__label {
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+.progress-step--completed .progress-step__circle {
+  background: #10b981;
+  border-color: #10b981;
+}
+
+.progress-step--completed .progress-step__number {
+  color: #ffffff;
+}
+
+.progress-step--completed .progress-step__label {
+  color: #1a1a1a;
+}
