@@ -1,0 +1,98 @@
+.application-progress-container {
+  width: 100%;
+  max-width: 390px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.progress-title {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin: 0 0 16px 0;
+  text-align: left;
+}
+
+.progress-divider {
+  height: 1px;
+  background-color: var(--border);
+  margin-bottom: 24px;
+}
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+}
+
+.step-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px;
+  background-color: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  min-height: 110px;
+  gap: 8px;
+}
+
+.step-number {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-h);
+  line-height: 1;
+}
+
+.step-icon {
+  font-size: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background-color: var(--accent-bg);
+  border-radius: 6px;
+}
+
+.step-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-h);
+  text-align: center;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+@media (max-width: 1024px) {
+  .application-progress-container {
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .progress-title {
+    font-size: 20px;
+  }
+
+  .steps-grid {
+    gap: 16px;
+  }
+
+  .step-item {
+    min-height: 100px;
+    padding: 12px;
+  }
+
+  .step-icon {
+    width: 36px;
+    height: 36px;
+    font-size: 28px;
+  }
+
+  .step-label {
+    font-size: 12px;
+  }
+}
