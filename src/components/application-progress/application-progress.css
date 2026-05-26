@@ -1,0 +1,122 @@
+.application-progress-container {
+  padding: 40px 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.application-progress-title {
+  font-size: 32px;
+  font-weight: 600;
+  color: var(--text-h);
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.stepper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.step-wrapper {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.step-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 0;
+  position: relative;
+  z-index: 1;
+}
+
+.step-icon-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.step-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--accent-bg);
+  border: 2px solid var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.step-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.step-number {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent);
+  display: none;
+}
+
+.step-label {
+  font-size: 16px;
+  color: var(--text-h);
+  font-weight: 500;
+  flex: 1;
+}
+
+.step-connector {
+  width: 2px;
+  height: 40px;
+  background: var(--border);
+  margin-left: 23px;
+  position: relative;
+  z-index: 0;
+}
+
+@media (max-width: 768px) {
+  .application-progress-container {
+    padding: 30px 16px;
+  }
+
+  .application-progress-title {
+    font-size: 24px;
+    margin-bottom: 30px;
+  }
+
+  .step-content {
+    gap: 12px;
+    padding: 16px 0;
+  }
+
+  .step-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .step-icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .step-label {
+    font-size: 14px;
+  }
+
+  .step-connector {
+    height: 30px;
+    margin-left: 19px;
+  }
+}
