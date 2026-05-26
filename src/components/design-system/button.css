@@ -1,0 +1,82 @@
+.button {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+}
+
+/* Size variants */
+.button--small {
+  padding: 0.4rem 0.8rem;
+  font-size: 12px;
+}
+
+.button--medium {
+  padding: 0.75rem 1.5rem;
+  font-size: 14px;
+}
+
+.button--large {
+  padding: 1rem 2rem;
+  font-size: 16px;
+}
+
+/* Color variants */
+.button--primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.button--primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
+}
+
+.button--primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.button--secondary {
+  background: var(--code-bg);
+  color: var(--text-h);
+  border: 1px solid var(--border);
+}
+
+.button--secondary:hover:not(:disabled) {
+  background: var(--social-bg);
+  border-color: var(--accent);
+}
+
+.button--outline {
+  background: transparent;
+  color: var(--accent);
+  border: 2px solid var(--accent);
+}
+
+.button--outline:hover:not(:disabled) {
+  background: rgba(170, 59, 255, 0.1);
+}
+
+/* Disabled state */
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (prefers-color-scheme: dark) {
+  .button--secondary {
+    background: rgba(47, 48, 58, 0.5);
+    color: var(--text-h);
+  }
+
+  .button--secondary:hover:not(:disabled) {
+    background: rgba(47, 48, 58, 0.8);
+  }
+}

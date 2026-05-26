@@ -5,6 +5,9 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import Login from './components/auth/login'
+import { Header } from './components/layout/Header'
+import { Dashboard } from './components/dashboard/Dashboard'
+import { About } from './components/pages/About'
 
 function Home() {
   const [count, setCount] = useState(0)
@@ -124,8 +127,11 @@ function Home() {
 function App() {
   return (
     <Router>
+      <Header />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/dashboard" element={<Dashboard />} />
+        <Route path="/about" element={<About />} />
         <Route path="/auth/login" element={<Login />} />
       </Routes>
     </Router>
