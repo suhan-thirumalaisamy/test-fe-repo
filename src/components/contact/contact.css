@@ -1,0 +1,250 @@
+.contact-page {
+  width: 100%;
+  background: #f9fafb;
+}
+
+/* Support Info Section */
+.support-info-section {
+  padding: 4rem 2rem;
+  background: white;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.support-info-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.support-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.support-description {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Contact Form Section */
+.contact-form-section {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.contact-form-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.form-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 2rem;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+@media (max-width: 640px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Confirmation Container */
+.confirmation-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.confirmation-checkbox {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: #667eea;
+}
+
+.confirmation-label {
+  font-size: 14px;
+  color: #4b5563;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.confirmation-error {
+  display: block;
+  font-size: 12px;
+  color: #dc2626;
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* reCAPTCHA Container */
+.recaptcha-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+  background: #f9fafb;
+  margin-bottom: 1rem;
+}
+
+.recaptcha-icon {
+  width: 24px;
+  height: 24px;
+  background: #d1d5db;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.recaptcha-text {
+  font-size: 12px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* Submit Button */
+.submit-button {
+  padding: 0.75rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s, opacity 0.2s;
+}
+
+.submit-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(102, 126, 234, 0.3);
+}
+
+.submit-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Issues Section */
+.issues-section {
+  padding: 4rem 2rem;
+  background: #f9fafb;
+  border-top: 1px solid #e5e7eb;
+}
+
+.issues-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.issues-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.issues-description {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Community Section */
+.community-section {
+  padding: 4rem 2rem;
+  background: white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.community-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.community-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.community-description {
+  font-size: 16px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  max-width: 600px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f3f4f6;
+  color: #6b7280;
+  transition: background-color 0.2s, color 0.2s;
+  text-decoration: none;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.social-icon:hover {
+  background: #667eea;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .support-title,
+  .issues-title,
+  .community-title {
+    font-size: 24px;
+  }
+
+  .form-title {
+    font-size: 24px;
+  }
+
+  .support-info-section,
+  .contact-form-section,
+  .issues-section,
+  .community-section {
+    padding: 2rem 1rem;
+  }
+}
