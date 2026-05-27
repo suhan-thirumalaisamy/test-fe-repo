@@ -5,6 +5,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import Login from './components/auth/login'
+import ContactUs from './components/contact/contact-us'
 
 function Home() {
   const [count, setCount] = useState(0)
@@ -127,6 +128,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/auth/login" element={<Login />} />
+        <Route path="/contact" element={<ContactUs />} />
       </Routes>
     </Router>
   )
