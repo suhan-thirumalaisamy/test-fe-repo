@@ -1,0 +1,237 @@
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: #18181a;
+  padding: 2rem;
+}
+
+.contact-box {
+  background: #18181a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 3rem;
+  width: 100%;
+  max-width: 900px;
+}
+
+.contact-title {
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 2rem;
+  font-family: 'Hedvig Letters Serif', serif;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.875rem;
+}
+
+.form-row.full-width {
+  grid-template-columns: 1fr;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.form-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 400;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+.form-input-container {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
+  padding: 0.875rem 1.1875rem;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.form-input-container:focus-within {
+  border-color: rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.form-input,
+.form-textarea {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Open Sauce Sans', sans-serif;
+  outline: none;
+  padding: 0;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+}
+
+.form-input--error {
+  color: #ff6b6b;
+}
+
+.textarea-container {
+  padding: 1.25rem;
+  align-items: flex-start;
+}
+
+.form-textarea {
+  width: 100%;
+  min-height: 120px;
+  resize: vertical;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+.form-error {
+  color: #ff6b6b;
+  font-size: 12px;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+.form-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6875rem;
+  margin: 1.5rem 0;
+}
+
+.form-checkbox {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  margin-top: 0.125rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 2px;
+  cursor: pointer;
+  accent-color: #ffffff;
+}
+
+.form-checkbox:focus {
+  outline: none;
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.confirmation-text {
+  color: #ffffff;
+  font-size: 14px;
+  font-family: 'Open Sauce Sans', sans-serif;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.confirmation-text a {
+  color: #ffffff;
+  text-decoration: underline;
+  transition: opacity 0.2s;
+}
+
+.confirmation-text a:hover {
+  opacity: 0.8;
+}
+
+.form-submit-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.form-submit-btn {
+  background: #ffffff;
+  color: #000000;
+  border: none;
+  border-radius: 4px;
+  padding: 0.625rem 1.25rem;
+  font-size: 16px;
+  font-weight: 400;
+  font-family: 'Open Sauce Sans', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+  min-width: 200px;
+  text-align: center;
+}
+
+.form-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.form-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.form-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recaptcha-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 10px;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+.recaptcha-badge svg {
+  width: 16px;
+  height: 16px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+@media (max-width: 768px) {
+  .contact-box {
+    padding: 1.5rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .form-submit-wrapper {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .form-submit-btn {
+    min-width: unset;
+    width: 100%;
+  }
+
+  .recaptcha-badge {
+    justify-content: center;
+  }
+}
