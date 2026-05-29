@@ -1,0 +1,427 @@
+/* Page Background */
+.contact-page {
+  background-color: #fef5eb;
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+}
+
+/* Navigation Bar */
+.contact-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: transparent;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.navbar-logo {
+  font-size: 18px;
+  font-weight: 600;
+  color: #000;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.navbar-link {
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-weight: 400;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-link:hover {
+  opacity: 0.7;
+}
+
+.navbar-button {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: 'Neue Regrade', sans-serif;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-button:hover {
+  opacity: 0.8;
+}
+
+/* Main Content */
+.contact-content {
+  display: flex;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 2rem;
+  gap: 3rem;
+}
+
+/* Left Section */
+.contact-left {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.contact-title-section {
+  margin-bottom: 1rem;
+}
+
+.contact-main-title {
+  font-family: 'Hedvig Letters Serif', serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* Support Info */
+.support-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.support-title {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.support-description {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.42;
+}
+
+/* Issues Section */
+.issues-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.5rem;
+  background-color: rgba(0, 0, 0, 0.04);
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.issues-title {
+  font-family: 'Hedvig Letters Serif', serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.06;
+}
+
+.issues-description {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.42;
+}
+
+.issues-description strong {
+  font-weight: 600;
+}
+
+/* Community Section */
+.community-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.community-title {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.25;
+  letter-spacing: -0.48px;
+}
+
+.community-description {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #000;
+  margin: 0;
+  line-height: 1.42;
+}
+
+.social-links {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.social-link {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 12px;
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.social-link:hover {
+  opacity: 0.7;
+}
+
+/* Form Container */
+.contact-form-container {
+  flex: 1;
+  background-color: #1a1a1a;
+  border-radius: 8px;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Form Row */
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.form-row.form-row--full {
+  grid-template-columns: 1fr;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-field--full {
+  grid-column: 1 / -1;
+}
+
+/* Form Label */
+.form-label {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+  margin: 0;
+  line-height: 1.24;
+}
+
+/* Form Input Container */
+.form-input-container {
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 1.8rem 1.2rem;
+  display: flex;
+  align-items: center;
+}
+
+.form-input-container--textarea {
+  padding: 1.25rem 1.2rem;
+  align-items: flex-start;
+}
+
+/* Form Input */
+.form-input {
+  background: transparent;
+  border: none;
+  color: #fff;
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  width: 100%;
+  outline: none;
+  opacity: 0.6;
+  line-height: 1.24;
+}
+
+.form-input::placeholder {
+  color: #fff;
+  opacity: 0.6;
+}
+
+.form-input:focus {
+  opacity: 1;
+}
+
+.form-input--error {
+  color: #ff6b6b;
+}
+
+/* Textarea */
+.form-textarea {
+  resize: vertical;
+  min-height: 100px;
+  font-family: 'Open Sauce Sans', sans-serif;
+}
+
+/* Form Error */
+.form-error {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 12px;
+  color: #ff6b6b;
+  margin-top: -0.25rem;
+}
+
+/* Confirmation Section */
+.form-confirmation {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.form-checkbox {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  min-height: 16px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 2px;
+  cursor: pointer;
+  margin-top: 0.25rem;
+  accent-color: #fff;
+}
+
+.confirmation-text {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #fff;
+  margin: 0;
+  line-height: 1.24;
+  letter-spacing: -0.56px;
+}
+
+.privacy-link {
+  color: #fff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.privacy-link:hover {
+  opacity: 0.8;
+}
+
+/* Submit Section */
+.form-submit {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.submit-button {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 0.625rem 1.25rem;
+  border-radius: 4px;
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  letter-spacing: -0.64px;
+}
+
+.submit-button:hover:not(:disabled) {
+  opacity: 0.8;
+}
+
+.submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recaptcha-notice {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.recaptcha-text {
+  font-family: 'Open Sauce Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  color: #fff;
+  margin: 0;
+  line-height: 1.24;
+  letter-spacing: -0.4px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .contact-content {
+    flex-direction: column;
+    padding: 1rem;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .navbar-menu {
+    gap: 1rem;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  .contact-navbar {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .navbar-menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .contact-form-container {
+    padding: 1.5rem;
+  }
+
+  .contact-main-title {
+    font-size: 20px;
+  }
+
+  .support-title {
+    font-size: 18px;
+  }
+}
