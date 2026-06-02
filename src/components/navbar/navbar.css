@@ -1,0 +1,107 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg) 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--color-text-white);
+}
+
+.navbar-logo {
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-black);
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.navbar-logo-icon {
+  width: 114px;
+  height: 20px;
+  background: var(--color-text-black);
+  border-radius: 2px;
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-4xl);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-menu-item {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  color: var(--color-text-black);
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-menu-item:hover {
+  opacity: 0.7;
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2xl);
+}
+
+.navbar-demo-link {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  color: var(--color-text-black);
+  text-decoration: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-demo-link:hover {
+  opacity: 0.7;
+}
+
+.navbar-get-started-btn {
+  background: var(--color-text-black);
+  color: var(--color-text-white);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl) var(--spacing-2xl);
+  font-family: var(--font-heading);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.navbar-get-started-btn:hover {
+  opacity: 0.9;
+}
+
+@media (max-width: 1024px) {
+  .navbar {
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+    padding: var(--spacing-2xl) 0;
+  }
+
+  .navbar-menu {
+    gap: var(--spacing-lg);
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .navbar-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .navbar-get-started-btn {
+    width: 100%;
+  }
+}

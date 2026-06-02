@@ -1,0 +1,100 @@
+.support-info-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2xl);
+  width: 100%;
+  max-width: 447px;
+}
+
+.support-section {
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-2xl);
+}
+
+.support-title {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-black);
+  margin: 0 0 var(--spacing-md) 0;
+  line-height: var(--line-height-tight);
+}
+
+.support-description {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-black);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+.support-issues-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-black);
+  margin: 0 0 var(--spacing-xl) 0;
+  line-height: var(--line-height-tight);
+}
+
+.support-issues-description {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-black);
+  line-height: var(--line-height-normal);
+  margin: 0;
+}
+
+.support-issues-description strong {
+  font-weight: var(--font-weight-semibold);
+}
+
+.support-socials {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-lg);
+}
+
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.social-icon-inner {
+  width: 20px;
+  height: 20px;
+  background: var(--color-text-black);
+  border-radius: 2px;
+}
+
+.social-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  color: var(--color-text-black);
+  font-weight: var(--font-weight-medium);
+}
+
+@media (max-width: 1024px) {
+  .support-info-wrapper {
+    max-width: 100%;
+  }
+
+  .support-section {
+    padding: var(--spacing-lg);
+  }
+}

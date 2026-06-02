@@ -1,0 +1,48 @@
+.contact-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: var(--color-text-white);
+}
+
+.contact-navbar {
+  padding: 0 var(--spacing-4xl);
+  border-bottom: 1px solid var(--color-border-dark);
+}
+
+.contact-content {
+  flex: 1;
+  display: flex;
+  gap: var(--spacing-4xl);
+  padding: var(--spacing-4xl);
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.contact-form-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.contact-support-section {
+  flex: 0 0 auto;
+  width: 447px;
+}
+
+@media (max-width: 1024px) {
+  .contact-navbar {
+    padding: 0 var(--spacing-2xl);
+  }
+
+  .contact-content {
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+    padding: var(--spacing-2xl);
+  }
+
+  .contact-support-section {
+    width: 100%;
+  }
+}
