@@ -1,0 +1,78 @@
+.community-card {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 8px;
+}
+
+.community-content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.community-title {
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+  color: #000000;
+  font-family: 'Open Sauce Sans', sans-serif;
+  letter-spacing: -0.48px;
+  line-height: 1.01;
+}
+
+.community-description {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+  font-family: 'Open Sauce Sans', sans-serif;
+  line-height: 1.42;
+  margin: 0;
+}
+
+.community-icons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.community-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.05);
+  color: #000000;
+  text-decoration: none;
+  transition: background-color 0.2s, transform 0.2s;
+}
+
+.community-icon:hover {
+  background: rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.community-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+@media (max-width: 768px) {
+  .community-card {
+    padding: 20px;
+    gap: 20px;
+  }
+
+  .community-title {
+    font-size: 20px;
+  }
+
+  .community-description {
+    font-size: 12px;
+  }
+}
