@@ -1,0 +1,194 @@
+.contact-form-wrapper {
+  background: var(--color-bg-form);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  width: 100%;
+  max-width: 739px;
+}
+
+.contact-form-title {
+  font-family: var(--font-serif);
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-white);
+  margin: 0 0 var(--spacing-4xl) 0;
+  line-height: var(--line-height-tight);
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--form-gap);
+}
+
+.form-fields-row {
+  display: flex;
+  gap: var(--form-field-gap);
+  width: 100%;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  flex: 1;
+  min-width: 0;
+}
+
+.form-field-full {
+  width: 100%;
+}
+
+.form-label {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  font-weight: var(--font-weight-regular);
+  color: var(--color-text-white);
+  line-height: var(--line-height-normal);
+}
+
+.form-input {
+  background: var(--color-input-bg);
+  border: none;
+  border-radius: var(--input-border-radius);
+  padding: var(--input-padding-vertical) var(--input-padding-horizontal);
+  height: var(--input-height);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-white);
+  box-sizing: border-box;
+  transition: background-color 0.2s;
+}
+
+.form-input::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-input:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.form-textarea {
+  background: var(--color-input-bg);
+  border: none;
+  border-radius: var(--input-border-radius);
+  padding: var(--textarea-padding-top) var(--input-padding-horizontal) var(--textarea-padding-bottom);
+  min-height: var(--textarea-height);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  color: var(--color-text-white);
+  resize: vertical;
+  box-sizing: border-box;
+  transition: background-color 0.2s;
+}
+
+.form-textarea::placeholder {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.form-textarea:focus {
+  outline: none;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.form-confirmation {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: flex-start;
+  margin-top: var(--spacing-2xl);
+}
+
+.form-checkbox {
+  width: 16px;
+  height: 16px;
+  min-width: 16px;
+  margin-top: 2px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  accent-color: var(--color-text-white);
+}
+
+.form-confirmation-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-label);
+  color: var(--color-text-white);
+  line-height: var(--line-height-normal);
+}
+
+.form-confirmation-text a {
+  color: var(--color-text-white);
+  text-decoration: underline;
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--spacing-lg);
+  align-items: center;
+  margin-top: var(--spacing-2xl);
+}
+
+.form-submit-btn {
+  background: var(--color-button-bg);
+  color: var(--color-button-text);
+  border: none;
+  border-radius: var(--radius-md);
+  padding: var(--spacing-xl) var(--spacing-2xl);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-regular);
+  cursor: pointer;
+  transition: opacity 0.2s;
+  min-width: 200px;
+  text-align: center;
+}
+
+.form-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.form-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recaptcha-badge {
+  background: var(--color-recaptcha-bg);
+  border: 1px solid rgba(88, 88, 96, 0.16);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+  width: fit-content;
+}
+
+.recaptcha-icon {
+  width: 16px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 2px;
+}
+
+.recaptcha-text {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-small);
+  color: var(--color-text-white);
+}
+
+@media (max-width: 1024px) {
+  .contact-form-wrapper {
+    padding: 24px;
+  }
+
+  .form-fields-row {
+    flex-direction: column;
+    gap: var(--spacing-2xl);
+  }
+
+  .form-field {
+    width: 100%;
+  }
+}
