@@ -1,0 +1,28 @@
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  border: 1px solid var(--color-border-default);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-surface-overlay);
+  accent-color: var(--color-brand-accent);
+}
+
+.checkbox-input:checked {
+  background-color: var(--color-brand-accent);
+  border-color: var(--color-brand-accent);
+}
+
+.checkbox-label {
+  font-family: var(--font-family-body);
+  font-size: 14px;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  user-select: none;
+}
