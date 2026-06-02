@@ -1,0 +1,38 @@
+.support-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.support-info-title {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+  color: #000000;
+  font-family: 'Hedvig Letters Serif', serif;
+  letter-spacing: -0.16px;
+  line-height: 1.06;
+}
+
+.support-info-description {
+  font-size: 12px;
+  font-weight: 400;
+  color: #000000;
+  font-family: 'Open Sauce Sans', sans-serif;
+  line-height: 1.42;
+  margin: 0;
+}
+
+.support-info-description strong {
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .support-info-title {
+    font-size: 14px;
+  }
+
+  .support-info-description {
+    font-size: 12px;
+  }
+}
