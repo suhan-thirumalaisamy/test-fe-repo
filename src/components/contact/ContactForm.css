@@ -1,0 +1,182 @@
+.contact-form-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  width: 100%;
+  max-width: 739px;
+  padding: var(--spacing-lg);
+  background-color: var(--color-bg-form);
+  border-radius: var(--radius-md);
+}
+
+.contact-form-title {
+  font-family: var(--font-family-serif);
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 87px;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 31px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-field--full {
+  grid-column: 1 / -1;
+}
+
+.form-label {
+  font-family: var(--font-family-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.form-input,
+.form-textarea {
+  font-family: var(--font-family-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  color: var(--color-text-primary);
+  background-color: var(--color-input-bg);
+  border: 1px solid var(--color-border-input);
+  border-radius: var(--radius-sm);
+  padding: 12px 16px;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: var(--color-input-placeholder);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-text-primary);
+}
+
+.form-input--error,
+.form-textarea--error {
+  border-color: #ff6b6b;
+}
+
+.form-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-error {
+  font-family: var(--font-family-sans);
+  font-size: 12px;
+  color: #ff6b6b;
+  margin-top: -8px;
+}
+
+.form-checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-top: var(--spacing-md);
+}
+
+.form-checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: var(--color-text-primary);
+}
+
+.form-checkbox-label {
+  font-family: var(--font-family-sans);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 17px;
+  color: var(--color-text-primary);
+  cursor: pointer;
+  margin: 0;
+}
+
+.form-checkbox-label a {
+  color: var(--color-text-primary);
+  text-decoration: underline;
+}
+
+.form-checkbox-label a:hover {
+  opacity: 0.8;
+}
+
+.form-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-lg);
+  margin-top: var(--spacing-md);
+}
+
+.form-submit-btn {
+  padding: 10px 20px;
+  background-color: var(--color-button-bg);
+  color: var(--color-button-text);
+  border: none;
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-sans);
+  font-size: 16px;
+  font-weight: 400;
+  cursor: pointer;
+  transition: opacity 0.2s;
+  min-width: 200px;
+  text-align: center;
+}
+
+.form-submit-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.form-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recaptcha-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  background-color: var(--color-recaptcha-bg);
+  border: 1px solid var(--color-recaptcha-border);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-family-sans);
+  font-size: 10px;
+  color: var(--color-text-primary);
+}
+
+.recaptcha-icon {
+  width: 16px;
+  height: 16px;
+  background-color: var(--color-text-primary);
+  border-radius: 2px;
+}
+
+.recaptcha-text {
+  white-space: nowrap;
+}
