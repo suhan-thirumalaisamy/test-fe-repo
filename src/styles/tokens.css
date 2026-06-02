@@ -1,0 +1,49 @@
+:root {
+  /* Surface Colors */
+  --color-surface-page: rgba(253, 247, 235, 1);
+  --color-surface-card: rgba(25, 25, 25, 1);
+  --color-surface-overlay: rgba(0, 0, 0, 0.04);
+
+  /* Brand Colors */
+  --color-brand-primary: rgba(255, 255, 255, 1);
+  --color-brand-secondary: rgba(25, 25, 25, 1);
+  --color-brand-accent: rgba(170, 59, 255, 1);
+
+  /* Text Colors */
+  --color-text-primary: rgba(255, 255, 255, 1);
+  --color-text-secondary: rgba(255, 255, 255, 0.6);
+  --color-text-muted: rgba(255, 255, 255, 0.4);
+  --color-text-on-brand: rgba(0, 0, 0, 1);
+  --color-text-dark: rgba(0, 0, 0, 1);
+
+  /* Border Colors */
+  --color-border-default: rgba(145, 145, 145, 0.16);
+  --color-border-focus: rgba(170, 59, 255, 0.5);
+
+  /* Semantic Colors */
+  --color-semantic-success: rgba(34, 197, 94, 1);
+  --color-semantic-warning: rgba(234, 179, 8, 1);
+  --color-semantic-error: rgba(239, 68, 68, 1);
+  --color-semantic-info: rgba(59, 130, 246, 1);
+
+  /* Typography */
+  --font-family-heading: 'Hedvig Letters Serif', Georgia, serif;
+  --font-family-body: 'Open Sauce Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-mono: ui-monospace, Consolas, monospace;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+}
