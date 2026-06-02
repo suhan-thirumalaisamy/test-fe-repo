@@ -1,0 +1,71 @@
+.footer {
+  background-color: #fff;
+  border-top: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 32px 40px;
+  margin-top: auto;
+}
+
+.footer-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-email {
+  flex: 1;
+}
+
+.email-label {
+  color: #000;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.social-icon:hover {
+  opacity: 0.6;
+}
+
+.social-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 24px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-email {
+    text-align: center;
+  }
+
+  .footer-socials {
+    justify-content: center;
+  }
+}
