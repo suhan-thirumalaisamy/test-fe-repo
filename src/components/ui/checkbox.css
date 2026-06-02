@@ -1,0 +1,29 @@
+.checkbox-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.checkbox-input {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: var(--color-form-button-bg);
+}
+
+.checkbox-label {
+  font-family: var(--font-family-sans);
+  font-size: 14px;
+  color: var(--color-form-text);
+  cursor: pointer;
+  line-height: 1.2;
+}
+
+.checkbox-label a {
+  color: var(--color-form-text);
+  text-decoration: underline;
+}
+
+.checkbox-label a:hover {
+  opacity: 0.8;
+}
