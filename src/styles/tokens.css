@@ -1,0 +1,28 @@
+:root {
+  /* Contact Page Colors */
+  --color-contact-bg: rgba(253, 246, 235, 1);
+  --color-form-bg: rgba(25, 25, 25, 1);
+  --color-form-text: rgba(255, 255, 255, 1);
+  --color-form-label: rgba(255, 255, 255, 1);
+  --color-form-input-bg: rgba(0, 0, 0, 0.04);
+  --color-form-input-border: rgba(145, 145, 145, 0.16);
+  --color-form-button-bg: rgba(255, 255, 255, 1);
+  --color-form-button-text: rgba(0, 0, 0, 1);
+  --color-recaptcha-bg: rgba(37, 37, 37, 1);
+  --color-recaptcha-border: rgba(145, 145, 145, 0.16);
+  --color-recaptcha-text: rgba(255, 255, 255, 1);
+  --color-support-text: rgba(0, 0, 0, 1);
+  --color-community-text: rgba(0, 0, 0, 1);
+  --color-community-desc: rgba(0, 0, 0, 1);
+  --color-section-bg: rgba(0, 0, 0, 0.04);
+  --color-section-border: rgba(0, 0, 0, 0.08);
+
+  /* Typography */
+  --font-family-sans: 'Open Sauce Sans', system-ui, 'Segoe UI', Roboto, sans-serif;
+  --font-family-serif: 'Hedvig Letters Serif', Georgia, serif;
+
+  /* Border Radius */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 8px;
+}
