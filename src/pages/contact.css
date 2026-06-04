@@ -1,0 +1,17 @@
+.contact-page {
+  background-color: var(--color-bg-page);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-main {
+  flex: 1;
+  padding: var(--spacing-4xl) 0;
+}
+
+@media (max-width: 768px) {
+  .contact-main {
+    padding: var(--spacing-2xl) 0;
+  }
+}
