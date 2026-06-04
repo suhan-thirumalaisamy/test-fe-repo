@@ -4,7 +4,9 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
+import './styles/tokens.css'
 import Login from './components/auth/login'
+import Contact from './pages/Contact'
 
 function Home() {
   const [count, setCount] = useState(0)
@@ -127,6 +129,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/auth/login" element={<Login />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </Router>
   )
